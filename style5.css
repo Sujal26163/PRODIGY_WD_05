@@ -1,0 +1,100 @@
+/* Blue + Sunset Futuristic Theme */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, deepskyblue, lightskyblue, gold, orange);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  color: navy;
+}
+
+/* Glass Container with glow */
+.container {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.7);
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0px 0px 25px 5px lightskyblue;
+  width: 380px;
+  border: 2px solid orange;
+  animation: glow 3s infinite alternate;
+}
+
+@keyframes glow {
+  from { box-shadow: 0 0 10px gold; }
+  to { box-shadow: 0 0 25px orange; }
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 2.2rem;
+  color: darkblue;
+  text-shadow: 0 0 10px gold;
+}
+
+/* Search Box */
+.search-box {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.search-box input {
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid orange;
+  outline: none;
+  width: 180px;
+  background: white;
+  color: darkblue;
+  text-align: center;
+  font-weight: bold;
+  box-shadow: 0 0 10px lightgoldenrodyellow inset;
+}
+
+.search-box input::placeholder {
+  color: gray;
+}
+
+/* Buttons - Blue with Sunset Hover */
+.search-box button, .location-btn {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  background: dodgerblue;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 0 10px deepskyblue;
+  font-weight: bold;
+}
+
+.search-box button:hover, .location-btn:hover {
+  background: orange;
+  box-shadow: 0 0 20px gold, 0 0 35px coral;
+}
+
+/* Weather Card */
+.weather-card {
+  background: lightyellow;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px lightcoral;
+  color: darkslateblue;
+}
+
+.weather-card h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: darkred;
+}
+
+.weather-card p {
+  margin: 8px 0;
+  font-size: 1rem;
+}
